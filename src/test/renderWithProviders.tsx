@@ -2,14 +2,10 @@
  * Testler için tüm sağlayıcılarla sarılmış render yardımcıları.
  */
 import type { ReactElement, ReactNode } from 'react';
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { QueryClient } from '@tanstack/react-query';
 import { render } from '@testing-library/react-native';
-import { PreferencesProvider } from '@/features/settings/PreferencesProvider';
-import { ServicesProvider } from '@/services/api/ServicesProvider';
-import { createMockServices } from '@/services/api/mock';
+import { AppProviders } from '@/providers/AppProviders';
 import type { Services } from '@/services/api';
-import { ThemeProvider } from '@/theme/ThemeProvider';
 
 /** Testlerde yeniden deneme kapalı Query istemcisi; hata durumları hemen görünsün. */
 export function createTestQueryClient(): QueryClient {
@@ -25,15 +21,9 @@ export const TEST_SAFE_AREA_METRICS = {
 /** Uygulamanın kök sağlayıcılarının test sürümü. */
 export function TestProviders({ children, services }: { children: ReactNode; services?: Services }) {
   return (
-    <SafeAreaProvider initialMetrics={TEST_SAFE_AREA_METRICS}>
-      <ServicesProvider services={services ?? createMockServices()}>
-        <QueryClientProvider client={createTestQueryClient()}>
-          <PreferencesProvider>
-            <ThemeProvider>{children}</ThemeProvider>
-          </PreferencesProvider>
-        </QueryClientProvider>
-      </ServicesProvider>
-    </SafeAreaProvider>
+    <AppProviders services={services} queryClient={createTestQueryClient()} initialMetrics={TEST_SAFE_AREA_METRICS}>
+      {children}
+    </AppProviders>
   );
 }
 

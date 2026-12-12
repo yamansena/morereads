@@ -1,17 +1,21 @@
 /**
  * Kitap verisi için TanStack Query kancaları.
  */
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useMutation, useQuery, useQueryClient, type UseQueryOptions } from '@tanstack/react-query';
 import { useServices } from '@/services/api/ServicesProvider';
 import type { Book, BookQuery, BookReview, BookStatus } from '@/services/api';
 import { queryKeys } from './queryKeys';
 
+/** `useBooks` için ek seçenekler (ör. aramada önceki sonucu korumak için `placeholderData`). */
+export type UseBooksOptions = Pick<UseQueryOptions<Book[]>, 'placeholderData' | 'enabled'>;
+
 /** Sorguya uyan kitap listesini getirir. */
-export function useBooks(query: BookQuery) {
+export function useBooks(query: BookQuery, options: UseBooksOptions = {}) {
   const { books } = useServices();
   return useQuery({
     queryKey: queryKeys.bookList(query),
     queryFn: () => books.list(query),
+    ...options,
   });
 }
 
