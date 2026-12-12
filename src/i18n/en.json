@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "MoreReads",
+    "save": "Save",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorBody": "We couldn't load this content. Please try again.",
+    "back": "Back"
+  },
+  "tabs": {
+    "library": "Library",
+    "clubs": "Clubs",
+    "profile": "Profile"
+  },
+  "status": {
+    "toRead": "To read",
+    "reading": "Reading",
+    "read": "Read"
+  },
+  "library": {
+    "title": "My library",
+    "searchPlaceholder": "Search by title or author",
+    "searchLabel": "Search books",
+    "clearSearch": "Clear search",
+    "statusFilterLabel": "Filter by reading status",
+    "bookCount_one": "{{count, number}} book",
+    "bookCount_other": "{{count, number}} books",
+    "empty": {
+      "toReadTitle": "Nothing on your list yet",
+      "toReadBody": "Books you want to read will appear here.",
+      "readingTitle": "You're not reading anything",
+      "readingBody": "Start a book and it will show up here.",
+      "readTitle": "No finished books yet",
+      "readBody": "Books you finish will be collected here.",
+      "searchTitle": "No results for “{{query}}”",
+      "searchBody": "Try a different title or author."
+    },
+    "openBook": "Open {{title}} by {{author}}"
+  },
+  "book": {
+    "title": "Book details",
+    "notFoundTitle": "Book not found",
+    "notFoundBody": "This book may have been removed.",
+    "byAuthor": "by {{author}}",
+    "pages_one": "{{count, number}} page",
+    "pages_other": "{{count, number}} pages",
+    "addedOn": "Added on {{date}}",
+    "coverLabel": "Cover of {{title}}",
+    "statusLabel": "Reading status",
+    "ratingLabel": "Your rating",
+    "rateStars_one": "Rate {{count}} star",
+    "rateStars_other": "Rate {{count}} stars",
+    "clearRating": "Clear rating",
+    "noteLabel": "Your notes",
+    "notePlaceholder": "What did you think about this book?",
+    "saveReview": "Save rating and notes",
+    "saved": "Saved",
+    "saveError": "Couldn't save. Please try again."
+  },
+  "clubs": {
+    "title": "Book clubs",
+    "emptyTitle": "Clubs are coming soon",
+    "emptyBody": "Soon you'll be able to join book clubs and read together with friends."
+  },
+  "profile": {
+    "title": "Profile",
+    "editPhoto": "Edit profile photo",
+    "photoLabel": "Profile photo of {{name}}",
+    "openSettings": "Open settings",
+    "statsTitle": "Reading stats",
+    "pagesRead": "Pages read"
+  },
+  "photoEditor": {
+    "title": "Edit photo",
+    "pickFromLibrary": "Choose from library",
+    "aspectLabel": "Crop ratio",
+    "aspectSquare": "Square 1:1",
+    "aspectPortrait": "Portrait 4:5",
+    "rotate": "Rotate 90°",
+    "brightness": "Brightness",
+    "brightnessValue": "{{value}}",
+    "previewLabel": "Photo preview",
+    "permissionDenied": "Photo library access was denied. You can allow it in system settings.",
+    "processing": "Applying changes…",
+    "saveError": "Couldn't apply the changes. Please try again."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "accent": "Accent color",
+    "accentOption": "{{name}} accent color"
+  },
+  "accents": {
+    "ocean": "Ocean Blue",
+    "forest": "Forest Green",
+    "coral": "Coral",
+    "rose": "Rose",
+    "purple": "Purple",
+    "amber": "Amber",
+    "teal": "Teal",
+    "indigo": "Indigo"
+  },
+  "languages": {
+    "tr": "Türkçe",
+    "en": "English"
+  }
+}
