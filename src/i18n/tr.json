@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "MoreReads",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "retry": "Tekrar dene",
+    "loading": "Yükleniyor…",
+    "errorTitle": "Bir şeyler ters gitti",
+    "errorBody": "İçerik yüklenemedi. Lütfen tekrar deneyin.",
+    "back": "Geri"
+  },
+  "tabs": {
+    "library": "Kütüphane",
+    "clubs": "Kulüpler",
+    "profile": "Profil"
+  },
+  "status": {
+    "toRead": "Okunacaklar",
+    "reading": "Okunuyor",
+    "read": "Okundu"
+  },
+  "library": {
+    "title": "Kütüphanem",
+    "searchPlaceholder": "Kitap adı veya yazar ara",
+    "searchLabel": "Kitap ara",
+    "clearSearch": "Aramayı temizle",
+    "statusFilterLabel": "Okuma durumuna göre filtrele",
+    "bookCount_one": "{{count}} kitap",
+    "bookCount_other": "{{count}} kitap",
+    "empty": {
+      "toReadTitle": "Listende henüz kitap yok",
+      "toReadBody": "Okumak istediğin kitaplar burada görünecek.",
+      "readingTitle": "Şu an okuduğun bir kitap yok",
+      "readingBody": "Bir kitaba başladığında burada görünecek.",
+      "readTitle": "Henüz bitirdiğin kitap yok",
+      "readBody": "Bitirdiğin kitaplar burada toplanacak.",
+      "searchTitle": "“{{query}}” için sonuç yok",
+      "searchBody": "Farklı bir kitap adı veya yazar dene."
+    },
+    "openBook": "{{author}} - {{title}} kitabını aç"
+  },
+  "book": {
+    "title": "Kitap detayı",
+    "notFoundTitle": "Kitap bulunamadı",
+    "notFoundBody": "Bu kitap kaldırılmış olabilir.",
+    "byAuthor": "{{author}}",
+    "pages_one": "{{count}} sayfa",
+    "pages_other": "{{count}} sayfa",
+    "addedOn": "Eklenme tarihi: {{date}}",
+    "coverLabel": "{{title}} kapağı",
+    "statusLabel": "Okuma durumu",
+    "ratingLabel": "Puanın",
+    "rateStars_one": "{{count}} yıldız ver",
+    "rateStars_other": "{{count}} yıldız ver",
+    "clearRating": "Puanı temizle",
+    "noteLabel": "Notların",
+    "notePlaceholder": "Bu kitap hakkında ne düşündün?",
+    "saveReview": "Puanı ve notu kaydet",
+    "saved": "Kaydedildi",
+    "saveError": "Kaydedilemedi. Lütfen tekrar deneyin."
+  },
+  "clubs": {
+    "title": "Kitap kulüpleri",
+    "emptyTitle": "Kulüpler çok yakında",
+    "emptyBody": "Yakında kitap kulüplerine katılıp arkadaşlarınla birlikte okuyabileceksin."
+  },
+  "profile": {
+    "title": "Profil",
+    "editPhoto": "Profil fotoğrafını düzenle",
+    "photoLabel": "{{name}} profil fotoğrafı",
+    "openSettings": "Ayarları aç",
+    "statsTitle": "Okuma istatistikleri",
+    "pagesRead": "Okunan sayfa"
+  },
+  "photoEditor": {
+    "title": "Fotoğrafı düzenle",
+    "pickFromLibrary": "Galeriden seç",
+    "aspectLabel": "Kırpma oranı",
+    "aspectSquare": "Kare 1:1",
+    "aspectPortrait": "Dikey 4:5",
+    "rotate": "90° döndür",
+    "brightness": "Parlaklık",
+    "brightnessValue": "{{value}}",
+    "previewLabel": "Fotoğraf önizlemesi",
+    "permissionDenied": "Galeri erişimine izin verilmedi. Sistem ayarlarından izin verebilirsin.",
+    "processing": "Değişiklikler uygulanıyor…",
+    "saveError": "Değişiklikler uygulanamadı. Lütfen tekrar deneyin."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "themeSystem": "Sistem",
+    "accent": "Vurgu rengi",
+    "accentOption": "{{name}} vurgu rengi"
+  },
+  "accents": {
+    "ocean": "Okyanus Mavisi",
+    "forest": "Orman Yeşili",
+    "coral": "Mercan",
+    "rose": "Gül",
+    "purple": "Mor",
+    "amber": "Kehribar",
+    "teal": "Turkuaz",
+    "indigo": "İndigo"
+  },
+  "languages": {
+    "tr": "Türkçe",
+    "en": "English"
+  }
+}
