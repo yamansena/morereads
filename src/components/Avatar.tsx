@@ -57,7 +57,7 @@ export function Avatar({ name, uri, size = 96, adjustments, accessibilityLabel }
     >
       {uri ? (
         <>
-          <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="cover" />
+          <Image testID="avatar-image" source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="cover" />
           {overlay.opacity > 0 ? (
             <View
               testID="brightness-overlay"
