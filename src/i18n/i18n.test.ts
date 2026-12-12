@@ -1,5 +1,6 @@
 import en from './en.json';
 import tr from './tr.json';
+import i18n from './index';
 import { detectLanguage, localeTagFor } from './languages';
 
 /** İç içe JSON nesnesinin tüm yaprak anahtarlarını nokta ile birleştirerek listeler. */
@@ -46,5 +47,15 @@ describe('localeTagFor', () => {
   it('dillere doğru yerel ayarı verir', () => {
     expect(localeTagFor('tr')).toBe('tr-TR');
     expect(localeTagFor('en')).toBe('en-US');
+  });
+});
+
+describe('i18next sayı biçimlendirme', () => {
+  it('sayfa sayısını dile göre biçimlendirir', async () => {
+    await i18n.changeLanguage('tr');
+    expect(i18n.t('book.pages', { count: 1463 })).toBe('1.463 sayfa');
+    await i18n.changeLanguage('en');
+    expect(i18n.t('book.pages', { count: 1463 })).toBe('1,463 pages');
+    expect(i18n.t('book.pages', { count: 1 })).toBe('1 page');
   });
 });

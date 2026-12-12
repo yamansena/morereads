@@ -33,7 +33,9 @@
         {
           "photosPermission": "MoreReads needs access to your photos to set a profile picture."
         }
-      ]
+      ],
+      "expo-font",
+      "expo-asset"
     ],
     "scheme": "morereads"
   }
