@@ -25,7 +25,9 @@ Run lint and typecheck before declaring any task done.
 
 ## Navigation & Routing
 
-- Use **Expo Router** for all navigation. Routes live in `src/app/` — every file there is a screen, `_layout.tsx` files define navigators. Keep non-route code (components, hooks, utils) outside `src/app/`.
+- Use **Expo Router** for all navigation. Routes live in the root `app/` folder — every file there is a screen, `_layout.tsx` files define navigators. Route files stay thin and re-export screens from `src/features/`; keep non-route code (components, hooks, utils) in `src/`.
+- Project docs: design spec in `docs/superpowers/specs/`, decisions in `docs/adr/`, phase scope and acceptance criteria in `docs/phases/`.
+- User-facing text only in `src/i18n/{tr,en}.json`; colors only from theme tokens (`useTheme()`); no `any`. `src/test/codeStandards.test.ts` enforces the last two.
 - Import `Link`, `router`, and `useLocalSearchParams` from `expo-router`.
 - Docs: https://docs.expo.dev/router/introduction.md
 

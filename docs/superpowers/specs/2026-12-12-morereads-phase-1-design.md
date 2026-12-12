@@ -1,7 +1,7 @@
 # MoreReads — Faz 1 ve Faz 2 (arayüz) Tasarım Dokümanı
 
 - **Tarih:** 2026-12-12
-- **Durum:** Onay bekliyor
+- **Durum:** Onaylandı (2026-12-12)
 - **İlgili:** ADR 0001–0004, `docs/phases/phase-1-frontend.md`
 
 ## 1. Amaç

@@ -13,9 +13,10 @@ MoreReads, iOS ve Android'de çalışacak bir mobil uygulama. Ekip küçük; tek
 4. **Ayrı native uygulamalar (Swift/Kotlin)** — En iyi platform deneyimi, iki kat maliyet.
 
 ## Karar
-React Native + Expo (managed workflow) + TypeScript `strict` modu. Yönlendirme için Expo Router. `any` yasak (`@typescript-eslint/no-explicit-any` ve kod incelemesi ile).
+React Native + Expo (managed workflow) + TypeScript `strict` modu. Yönlendirme için Expo Router. `any` yasak; `src/test/codeStandards.test.ts` kaynak kodu tarayarak bunu her test çalıştırmasında doğrular.
 
 ## Sonuçlar
+- Uygulama Expo SDK 58 (React Native 0.88, React 19.3) ile kuruldu.
 - ➕ Tek kod tabanı, hızlı yenileme, Expo modülleriyle native yeteneklere kolay erişim.
 - ➕ Strict TS, servis arayüzlerinin (ADR 0002) sözleşme olarak kullanılmasını sağlar.
 - ➖ Expo SDK'nın desteklemediği bir native ihtiyaç doğarsa development build / config plugin gerekir.
